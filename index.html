@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cognifyz - Task 4</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Navigation Bar (Client-Side Routing) -->
+  <nav class="navbar">
+    <div class="logo">MyWebApp</div>
+    <ul class="nav-links">
+      <li><a href="#home" class="nav-btn active">Home</a></li>
+      <li><a href="#register" class="nav-btn">Register</a></li>
+      <li><a href="#dashboard" class="nav-btn">Dashboard</a></li>
+    </ul>
+  </nav>
+
+  <!-- Pages / Sections -->
+  <main class="content">
+
+    <!-- Home Page -->
+    <section id="home" class="page active-page">
+      <h1>Welcome to Our Platform</h1>
+      <p>Explore our features and register to get started!</p>
+    </section>
+
+    <!-- Register Page -->
+    <section id="register" class="page">
+      <h2>Create an Account</h2>
+      <form id="signupForm" novalidate>
+        
+        <div class="input-group">
+          <label for="username">Full Name</label>
+          <input type="text" id="username" placeholder="John Doe" required />
+          <span class="error-msg" id="nameError"></span>
+        </div>
+
+        <div class="input-group">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" placeholder="john@example.com" required />
+          <span class="error-msg" id="emailError"></span>
+        </div>
+
+        <div class="input-group">
+          <label for="password">Password</label>
+          <input type="password" id="password" placeholder="Enter password" required />
+          
+          <!-- Password Strength Indicator -->
+          <div class="strength-meter">
+            <div id="strengthBar" class="bar"></div>
+          </div>
+          <small id="strengthText" class="strength-text">Enter a password</small>
+          <span class="error-msg" id="passError"></span>
+        </div>
+
+        <button type="submit" id="submitBtn">Register</button>
+      </form>
+    </section>
+
+    <!-- Dashboard Page -->
+    <section id="dashboard" class="page">
+      <h2>Registered Users</h2>
+      <p>Newly added users will dynamically appear below:</p>
+      <div id="userList" class="user-cards-container">
+        <!-- Dynamic Cards Will Appear Here -->
+      </div>
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
